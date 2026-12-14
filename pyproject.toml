@@ -1,0 +1,18 @@
+[project]
+name = "sylvester-correlation-recovery"
+version = "0.1.0"
+description = "Code for the paper: Recovering multiple signals from noisy correlation measurements via full Sylvester subresultants"
+readme = "README.md"
+authors = [
+    { name = "Julien Flamant", email = "julien.flamant@cnrs.fr" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.3",
+    "scipy>=1.18.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
